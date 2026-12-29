@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G0069: Bridge Racer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header class="hud" aria-label="Game status">
+      <div class="hud-title">
+        <span class="badge">G0069</span>
+        <h1>Bridge Racer</h1>
+      </div>
+      <div class="hud-stats">
+        <div class="stat">
+          <span class="label">SCORE</span>
+          <span id="scoreValue" class="value">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">BEST</span>
+          <span id="bestValue" class="value">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">SPEED</span>
+          <span id="speedValue" class="value">0</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="stage">
+      <canvas id="gameCanvas" width="480" height="720" aria-label="Bridge Racer game canvas"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="card">
+          <h2 id="overlayTitle">G0069: Bridge Racer</h2>
+          <p id="overlayText">
+            Stay on the bridge, dodge barriers, and jump over gaps with
+            <kbd>Space</kbd>. Collect gold cells to boost your score.
+          </p>
+          <div id="finalStats" class="final-stats hidden">
+            <span>Score: <strong id="finalScore">0</strong></span>
+            <span>Distance: <strong id="finalDistance">0m</strong></span>
+          </div>
+          <button id="startBtn" type="button">Start Race</button>
+          <p class="controls-hint">
+            <kbd>A</kbd>/<kbd>D</kbd> or <kbd>←</kbd>/<kbd>→</kbd> Steer ·
+            <kbd>W</kbd>/<kbd>S</kbd> or <kbd>↑</kbd>/<kbd>↓</kbd> Throttle ·
+            <kbd>Space</kbd> Jump
+          </p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="game.js" defer></script>
+</body>
+</html>
